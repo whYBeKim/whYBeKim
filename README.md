@@ -18,7 +18,7 @@ I work on **post-quantum cryptography (PQC) implementation and hardware security
 
 [![Homepage Badge](./assets/homepage-badge.svg)](https://www.ybgraphy.com/)
 [![Lab Badge](https://img.shields.io/badge/-CSELAB-blue?style=flat-square&logo=BandLab&logoColor=white&link=https://sites.google.com/kookmin.ac.kr/cselab/)](https://sites.google.com/kookmin.ac.kr/cselab/)
-[![GoogleScholar in Badge](https://img.shields.io/badge/-GoogleScholar-lightgrey?style=flat-square&logo=GoogleScholar&logoColor=white&link=https://scholar.google.co.kr/citations?user=jGR5arMAAAAJ&hl=ko)](https://scholar.google.co.kr/citations?user=jGR5arMAAAAJ&hl=ko)
+[![GoogleScholar in Badge](https://img.shields.io/badge/-GoogleScholar-lightgrey?style=flat-square&logo=GoogleScholar&logoColor=white&link=https://scholar.google.co.kr/citations?user=BpC5kYcAAAAJ&hl=ko)](https://scholar.google.co.kr/citations?user=BpC5kYcAAAAJ&hl=ko)
 [![Gmail Badge](https://img.shields.io/badge/-Gmail-d14836?style=flat-square&logo=Gmail&logoColor=white&link=mailto:darania@kookmin.ac.kr)](mailto:darania@kookmin.ac.kr)
 <!-- [![StackOverflow in Badge](https://img.shields.io/badge/-StackOverflow-orange?style=flat-square&logo=StackOverflow&logoColor=white&link=https://stackoverflow.com/users/17014954/youngbeom-kim)](https://stackoverflow.com/users/17014954/youngbeom-kim)
 [![Linked in Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=LinkedIn&logoColor=white&link=https://www.linkedin.com/in/%EC%98%81%EB%B2%94-%EA%B9%80-6a7b8b187/)](https://www.linkedin.com/in/%EC%98%81%EB%B2%94-%EA%B9%80-6a7b8b187/)
